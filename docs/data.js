@@ -1,5 +1,5 @@
 window.WEATHER_DATA = {
-  "updated_at": "2026-12-04 06:52",
+  "updated_at": "2026-12-04 20:18",
   "level": 0,
   "result_text": "該当なし",
   "p3d": 8.5,
