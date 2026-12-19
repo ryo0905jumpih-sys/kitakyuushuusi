@@ -1,9 +1,9 @@
 window.WEATHER_DATA = {
-  "updated_at": "2026-12-18 10:48",
+  "updated_at": "2026-12-19 10:43",
   "level": 0,
   "result_text": "該当なし",
   "p3d": 8.5,
-  "p30d": 129.0,
+  "p30d": 128.0,
   "is_dry": false,
   "is_strong_wind": false,
   "wind_text": "なし",
