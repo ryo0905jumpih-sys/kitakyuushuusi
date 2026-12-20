@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 08:02",
+  "updated_at": "2026-12-21 08:34",
   "level": 0,
   "result_text": "該当なし",
-  "p3d": 3.5,
-  "p30d": 124.0,
+  "p3d": 16.0,
+  "p30d": 135.5,
   "is_dry": false,
   "is_strong_wind": false,
   "wind_text": "なし",
